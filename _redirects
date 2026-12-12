@@ -1,0 +1,6 @@
+# Archivos internos que no deben ser públicos.
+/.git/*          /404.html  404!
+/herramientas/*  /404.html  404!
+/README.md       /404.html  404!
+/.gitignore      /404.html  404!
+/.gitattributes  /404.html  404!

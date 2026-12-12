@@ -1,0 +1,5 @@
+*.html text eol=lf
+*.css text eol=lf
+*.txt text eol=lf
+_headers text eol=lf
+_redirects text eol=lf
