@@ -167,3 +167,5 @@ details[open] summary span[aria-hidden]{transform:rotate(45deg)}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 /* Fotos de hielo: tienen poca resolución y en escritorio no se estiran a todo el ancho */
 @media (min-width:600px){.s81,.s94{max-width:440px;margin-left:auto;margin-right:auto}.s81{height:520px}.s94{height:380px}}
+.sub-despertar{margin:14px 0 0;font:600 22px/1.3 Inter,system-ui,sans-serif;color:#FFF6E6;max-width:480px}
+@media (max-width:480px){.s59{font-size:clamp(44px,14vw,64px)}}
