@@ -194,3 +194,21 @@ details[open] summary span[aria-hidden]{transform:rotate(45deg)}
 @keyframes vive-in{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 @keyframes vive-zoom{from{transform:scale(1.07)}to{transform:scale(1)}}
 }}
+
+/* Despertar: hero a dos columnas en escritorio (texto + foto alta), cabe sin scroll sobre la barra de Entradas */
+@media (min-width:900px){
+.s77{background:radial-gradient(720px 520px at 28% 52%,rgba(184,98,46,.38),transparent 70%),#0C0A09}
+.s77 .s78{max-width:1240px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:72px;align-items:center;align-content:start;box-sizing:border-box;padding-top:24px;padding-bottom:104px}
+.s77 .s8{grid-column:1/-1}
+.s77 .s81{grid-column:2;grid-row:2;max-width:none;width:100%;margin:18px 0 0;height:clamp(380px,calc(100vh - 210px),720px)}
+.s77 .s82{object-position:50% 30%}
+.hero-texto{grid-column:1;grid-row:2;margin-top:18px}
+.hero-texto .s84{font-size:clamp(76px,8.4vw,124px);text-align:left;margin-top:0;white-space:nowrap;width:max-content}
+.hero-texto .s85,.hero-texto .s86,.hero-texto .s87,.hero-texto .s90,.hero-texto .s92{text-align:left}
+.hero-texto .s85{letter-spacing:.3em;margin-top:8px}
+.hero-texto .s86{margin:18px 0 0;max-width:500px;font-size:19px}
+.hero-texto .s87{justify-content:flex-start;margin-top:20px}
+.hero-texto .s90{margin-top:22px}
+.hero-texto .s91{width:auto;min-width:300px;min-height:54px}
+.hero-texto .s92{margin-top:10px}
+}
