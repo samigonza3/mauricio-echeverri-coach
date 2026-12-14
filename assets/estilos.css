@@ -177,3 +177,20 @@ details[open] summary span[aria-hidden]{transform:rotate(45deg)}
 .cinta:hover .cinta-pista,.cinta:focus .cinta-pista,.cinta:active .cinta-pista{animation-play-state:paused}
 @keyframes cinta{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.cinta{-webkit-mask-image:none;mask-image:none;overflow-x:auto}.cinta-pista{animation:none}.cinta-item[aria-hidden="true"]{display:none}}
+
+/* Despertar: una foto por punto en "¿Qué vas a vivir?" */
+.vive-item{display:grid;grid-template-columns:1fr;gap:20px;padding:36px 0;border-top:1px solid rgba(124,52,16,.18)}
+.vive-item>.s31{border-top:0;padding:0}
+.vive-foto{margin:0;border-radius:28px;overflow:hidden;aspect-ratio:4/3;background:#1B120E}
+.vive-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.vf-mov img{object-position:50% 50%}
+.vf-qui img{object-position:50% 45%}
+.vf-alt img{object-position:50% 55%}
+.vf-inm img{object-position:50% 35%}
+@media (min-width:820px){.vive-item{grid-template-columns:1fr 1fr;gap:56px;align-items:center}.vive-item:nth-of-type(even) .vive-foto{order:-1}.vive-foto{aspect-ratio:5/4}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+.vive-item{animation:vive-in linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+.vive-foto img{animation:vive-zoom linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+@keyframes vive-in{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes vive-zoom{from{transform:scale(1.07)}to{transform:scale(1)}}
+}}
