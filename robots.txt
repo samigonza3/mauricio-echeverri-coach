@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://TU-DOMINIO.example/sitemap.xml
+Sitemap: https://mauricioecheverry.netlify.app/sitemap.xml

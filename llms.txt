@@ -5,8 +5,8 @@
 Mauricio se presenta como coach en dinámicas de alto impacto, firewalking e inmersión en hielo, y como guía en respiración, quietud y conciencia. Sus experiencias son vivenciales: no son un tratamiento médico ni terapéutico y no garantizan resultados.
 
 ## Páginas
-- [Mauricio Echeverry](https://TU-DOMINIO.example/): quién es, su historia y lo que practica.
-- [Despertar](https://TU-DOMINIO.example/despertar.html): inmersión en hielo y despertar de conciencia, 6 horas presenciales en Cali.
+- [Mauricio Echeverry](https://mauricioecheverry.netlify.app/): quién es, su historia y lo que practica.
+- [Despertar](https://mauricioecheverry.netlify.app/despertar.html): inmersión en hielo y despertar de conciencia, 6 horas presenciales en Cali.
 
 ## Despertar
 - Qué es: un día presencial de inmersión en hielo y despertar de conciencia.
