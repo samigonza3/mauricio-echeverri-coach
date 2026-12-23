@@ -213,3 +213,18 @@ details[open] summary span[aria-hidden]{transform:rotate(45deg)}
 .hero-texto .s91{width:auto;min-width:300px;min-height:54px}
 .hero-texto .s92{margin-top:10px}
 }
+
+/* Volver al origen */
+.vao-titulo{white-space:normal;width:auto;font-size:clamp(56px,13vw,84px);line-height:.96}
+.vao-etapa{display:flex;gap:24px;align-items:flex-start;padding:28px 0;border-top:1px solid rgba(124,52,16,.18)}
+.vao-etapa .s32{font-size:64px;min-width:48px}
+.vao-dias{margin:0 0 4px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#9A3F0F}
+.vao-lista{max-width:760px}
+.vao-fechas{max-width:760px;margin:0 auto}
+.vao-fecha{display:flex;gap:24px;align-items:baseline;padding:20px 0;border-top:1px solid rgba(232,146,58,.22)}
+.vao-fecha b{flex:none;min-width:120px;font-family:Antonio,'Bebas Neue',Impact,sans-serif;text-transform:uppercase;font-weight:600;font-size:26px;line-height:1;color:#FFC27D}
+.vao-fecha p{margin:0;color:#FFF6E6}
+.vao-nota{margin:20px auto 0;max-width:760px;font-size:15px;color:#CDBBA8}
+.vao-pilares{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 40px;max-width:760px;margin-top:8px}
+@media(max-width:520px){.vao-fecha{flex-direction:column;gap:6px}}
+.s97 .vao-fechas{margin-top:32px}
