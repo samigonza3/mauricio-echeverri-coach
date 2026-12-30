@@ -8,4 +8,4 @@ Sitio estático (Netlify). Se publica esta carpeta tal cual.
 3. Confirmar lugar, cupos, pago, qué incluye, contraindicaciones y los títulos (entidades y fechas), y quitar los avisos "por confirmar" de las páginas, `llms.txt` y los datos estructurados.
 4. Que Mauricio revise `privacidad.html` y `terminos.html`.
 
-Después del 20 de diciembre de 2026 hay que actualizar o retirar Despertar (página, barra fija, datos estructurados y `llms.txt`).
+Despertar muestra "próximamente nueva fecha" (30 dic 2026) y enlaza a `memorias.html` (fotos y GIF del último evento). Cuando haya nueva fecha hay que volver a poner fecha, precios, barra fija, datos estructurados (Event) y `llms.txt`. Antes de publicar nuevas fotos de personas, tener autorización escrita de quienes aparecen.

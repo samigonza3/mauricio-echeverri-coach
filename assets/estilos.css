@@ -229,3 +229,20 @@ details[open] summary span[aria-hidden]{transform:rotate(45deg)}
 @media(max-width:520px){.vao-fecha{flex-direction:column;gap:6px}}
 .s97 .vao-fechas{margin-top:32px}
 .vao-hero-img{object-position:50% 62%}
+
+/* Despertar: Últimos DESPERTAR y memorias */
+.ultimos-tira{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0;text-decoration:none}
+.ultimos-tira img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px;display:block;background:#1B120E}
+.proxima{text-align:center}
+.memo-hero{background:radial-gradient(620px 420px at 50% 40%,rgba(184,98,46,.4),transparent 70%),#0C0A09;color:#FFF6E6;padding:24px 0 80px;text-align:center}
+.memo-hero .s8{display:flex;justify-content:center;align-items:center;gap:12px;margin-bottom:56px}
+.memo-titulo{font-family:Antonio,'Bebas Neue',Impact,sans-serif;text-transform:uppercase;font-weight:600;margin:0;line-height:.96;font-size:clamp(64px,16vw,128px);background:linear-gradient(180deg,#FFF1D6 0%,#E8923A 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.memo-sub{margin:20px auto 0;max-width:560px;font-size:19px;color:#E9D9C4}
+.memo-fecha{margin:14px 0 0;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#FAE6C3}
+.memo-galeria{display:grid;grid-template-columns:1fr;gap:16px;margin-top:40px}
+.memo-foto{margin:0;border-radius:28px;overflow:hidden;background:#1B120E}
+.memo-foto img{width:100%;height:auto;display:block}
+.memo-foto figcaption{padding:14px 20px 18px;font-size:15px;color:#E9D9C4;background:#150E0B}
+.memo-pie{max-width:560px;margin:28px auto 0;text-align:center;color:#6B5648;font-size:16px}
+@media (min-width:700px){.memo-galeria{grid-template-columns:repeat(2,1fr);gap:20px}}
+@media (min-width:1000px){.memo-galeria{grid-template-columns:repeat(3,1fr)}}
