@@ -228,3 +228,4 @@ details[open] summary span[aria-hidden]{transform:rotate(45deg)}
 .vao-pilares{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 40px;max-width:760px;margin-top:8px}
 @media(max-width:520px){.vao-fecha{flex-direction:column;gap:6px}}
 .s97 .vao-fechas{margin-top:32px}
+.vao-hero-img{object-position:50% 62%}
